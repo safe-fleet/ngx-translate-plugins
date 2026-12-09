@@ -92,21 +92,17 @@
   },
   "overrides": {
     "@angular/cli": {
-      "glob": "^14.0.6",
-      "minimatch": "^11.0.8"
-    },
-    "@typescript-eslint/typescript-estree": {
-      "minimatch": "^11.0.8"
-    },
-    "prettier-eslint": {
-      "minimatch": "^11.0.8"
+      "glob": "^14.0.9",
+      "minimatch": "^11.0.12",
+      "tar": "^8.1.5"
     },
     "jest": {
-      "glob": "^14.0.6"
+      "glob": "^14.0.9",
+      "minimatch": "^11.0.12"
     },
-    "test-exclude": {
-      "glob": "^14.0.6",
-      "minimatch": "^11.0.8"
+    "jest-preset-angular": {
+      "glob": "^14.0.9",
+      "minimatch": "^11.0.12"
     }
   }
 }
